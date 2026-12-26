@@ -1,0 +1,6 @@
+{
+  "name": "Framelet",
+  "description": "Create, preview, and export short animated videos right in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
